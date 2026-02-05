@@ -5,7 +5,6 @@ import {
   Paper,
   Typography,
   Box,
-  Grid,
   LinearProgress,
   Chip
 } from '@mui/material';
@@ -37,10 +36,9 @@ const ChartsSection: React.FC = () => {
   };
 
   return (
-    <Grid container spacing={2}>
+    <Box display="flex" flexDirection="column" gap={2}>
       {/* Component Distribution Pie Chart */}
-      <Grid item xs={12}>
-        <Paper sx={{ p: 2, height: 300 }}>
+      <Paper sx={{ p: 2, height: 300 }}>
           <Typography variant="h6" gutterBottom>
             Component Distribution
           </Typography>
@@ -52,7 +50,7 @@ const ChartsSection: React.FC = () => {
                   cx="50%"
                   cy="50%"
                   labelLine={false}
-                  label={({ name, percent }) => `${name} ${(percent * 100).toFixed(0)}%`}
+                  label={({ name, percent }) => `${name} ${((percent || 0) * 100).toFixed(0)}%`}
                   outerRadius={80}
                   fill="#8884d8"
                   dataKey="value"
@@ -65,12 +63,10 @@ const ChartsSection: React.FC = () => {
               </PieChart>
             </ResponsiveContainer>
           </Box>
-        </Paper>
-      </Grid>
+      </Paper>
 
       {/* Quality Attributes */}
-      <Grid item xs={12}>
-        <Paper sx={{ p: 2 }}>
+      <Paper sx={{ p: 2 }}>
           <Typography variant="h6" gutterBottom>
             Quality Attributes
           </Typography>
@@ -99,8 +95,7 @@ const ChartsSection: React.FC = () => {
             </Box>
           ))}
         </Paper>
-      </Grid>
-    </Grid>
+    </Box>
   );
 };
 

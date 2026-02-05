@@ -4,68 +4,42 @@ export const theme = createTheme({
   palette: {
     mode: "light",
     primary: {
-      lighter: "#e3f2fd",
-      100: "#bbdefb",
-      200: "#90caf9",
       light: "#64b5f6",
-      400: "#42a5f5",
       main: "#1890ff",
       dark: "#1565c0",
-      700: "#1976d2",
-      darker: "#0d47a1",
-      900: "#0a3d91",
       contrastText: "#fff"
-    },
+    } as any,
     secondary: {
-      lighter: "#fafafa",
-      100: "#f5f5f5",
-      200: "#f0f0f0",
       light: "#d9d9d9",
-      400: "#bfbfbf",
       main: "#8c8c8c",
-      600: "#595959",
       dark: "#262626",
-      800: "#262626",
-      darker: "#141414",
-      A100: "#ffffff",
-      A200: "#434343",
-      A300: "#1f1f1f",
       contrastText: "#ffffff"
-    },
+    } as any,
     error: {
-      lighter: "#ffebee",
       light: "#ef9a9a",
       main: "#ff4d4f",
       dark: "#c62828",
-      darker: "#b71c1c",
       contrastText: "#fff"
-    },
+    } as any,
     warning: {
-      lighter: "#fff8e1",
       light: "#ffe082",
       main: "#faad14",
       dark: "#f57c00",
-      darker: "#e65100",
       contrastText: "#f5f5f5"
-    },
+    } as any,
     info: {
-      lighter: "#e0f7fa",
       light: "#4dd0e1",
       main: "#00bcd4",
       dark: "#0097a7",
-      darker: "#006064",
       contrastText: "#fff"
-    },
+    } as any,
     success: {
-      lighter: "#e8f5e9",
       light: "#81c784",
       main: "#52c41a",
       dark: "#388e3c",
-      darker: "#1b5e20",
       contrastText: "#fff"
-    },
+    } as any,
     grey: {
-      0: "#ffffff",
       50: "#fafafa",
       100: "#f5f5f5",
       200: "#f0f0f0",
@@ -75,14 +49,8 @@ export const theme = createTheme({
       600: "#595959",
       700: "#262626",
       800: "#262626",
-      900: "#141414",
-      A50: "#fafafb",
-      A100: "#bfbfbf",
-      A200: "#434343",
-      A400: "#434343",
-      A700: "#1f1f1f",
-      A800: "#e6ebf1"
-    },
+      900: "#141414"
+    } as any,
     text: {
       primary: "#262626",
       secondary: "#8c8c8c",
@@ -206,10 +174,6 @@ export const theme = createTheme({
       styleOverrides: {
         root: {
           borderRadius: 4
-        },
-        sizeLarge: {
-          fontSize: "1rem",
-          height: 40
         }
       }
     },

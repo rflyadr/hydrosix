@@ -40,7 +40,7 @@ const RealTimeChart: React.FC = () => {
             <YAxis yAxisId="right" orientation="right" stroke="#666" />
             <Tooltip 
               labelFormatter={(value) => `Time: ${value}:00`}
-              formatter={(value: any, name: string) => [
+              formatter={(value: any, name?: string) => [
                 name === 'responseTime' ? `${value}ms` : value,
                 name === 'requests' ? 'Requests' : 
                 name === 'errors' ? 'Errors' : 'Response Time'
